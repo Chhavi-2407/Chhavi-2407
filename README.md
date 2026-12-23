@@ -30,6 +30,13 @@ I'm a Computer Science student interested in building practical software project
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Chhavi-2407&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chhavi-2407&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
 ### 📌 Featured Projects
 
 Currently working on projects involving
