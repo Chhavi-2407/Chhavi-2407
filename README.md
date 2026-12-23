@@ -10,25 +10,30 @@ I'm a Computer Science student interested in building practical software project
 - 🤖 Interested in Artificial Intelligence
 - 🚀 Building projects and learning by doing
 
-### 🛠️ Tech Stack
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js" />
+</p>
 
-**Languages**
-- Python
-- JavaScript
-- SQL
-- HTML
-- CSS
+### 🌐 Web Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs,express" />
+</p>
 
-**Tools & Technologies**
-- Git & GitHub
-- Node.js
-- Express.js
-- MongoDB
-- PostgreSQL
+### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
+</p>
+
+### ⚙️ Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ### 📌 Featured Projects
 
-Coming soon! I'm working on documenting my projects here.
+Currently working on projects involving
+web development, backend systems and databases.
 
 ### 🌱 Currently Learning
 
