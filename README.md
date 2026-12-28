@@ -1,3 +1,5 @@
+![Chhavi's GitHub Banner](github_banner.png)
+
 # Hi, I'm Chhavi! 👋
 
 ### Computer Science Student | Aspiring Software Developer
